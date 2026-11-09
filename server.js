@@ -35,7 +35,9 @@ const MODEL_MAPPING = {
   'step-3.7-flash': 'stepfun-ai/step-3.7-flash',
   'mistral4': 'mistralai/mistral-large-4-1t-a52b',
   'minimax': 'minimaxai/minimax-m3.1-flash',
-  'nemotron-3': 'nvidia/nemotron-3-super-120b-a12b'
+  'nemotron-3-ultra': 'nvidia/nemotron-3-ultra-550b-a55b',
+  'nemotron-3-super': 'nvidia/nemotron-3.5-super-vl-120b-a12b',
+  'nemotron-3-lightning': 'nvidia/nemotron-3.5-lightning-30b-a3b'
 };
 
 // Health check endpoint
