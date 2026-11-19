@@ -26,7 +26,7 @@ const MODEL_MAPPING = {
   'deepseek-v4.1-flash': 'deepseek-ai/deepseek-v4.1-flash',
   'glm-5.3': 'z-ai/glm-5.3',
   'glm-5.3-flash': 'z-ai/glm-5.3-flash',
-  'kimi-k3': 'moonshotai/kimi-k3',
+  'kimi-k3': 'moonshotai/kimi-k3.1-pro',
   'step-5-preview': 'stepfun-ai/step-5-preview',
   'diffusiongemma': 'google/diffusiongemma-26b-a4b-it',
   'gpt-oss-120b': 'openai/gpt-oss-120b',
